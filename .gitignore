@@ -1,0 +1,4 @@
+﻿.vscode/
+Synthetic_Driving_Risk_Dataset/
+__pycache__/
+*.pyc
